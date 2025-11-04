@@ -1,0 +1,25 @@
+{
+    "name": "Jessica Diaz",
+    "age": 103,
+    "address": {
+        "street": "King Well",
+        "city": "North Luis",
+        "state": "Kansas",
+        "zip": "98362"
+    },
+    "contact": {
+        "phone": "8735164227",
+        "servicePhone": "800873756"
+    },
+    "birthday": "1922-20-06",
+    "ip": "191.187.130.41",
+    "foo": "bar",
+    "profile": {
+        "about": "Feel buy soon week miss. Left certainly tend meet office station sure.\nMaybe tend that window turn hard. Yourself agreement by free nothing.",
+        "bio": "Big right itself. Turn own avoid. Debate market director agent most others reason.\nState simply then room figure international marriage. Too prove power choose bank piece first."
+    },
+    "currency": [
+        "NOK",
+        "Norwegian krone"
+    ]
+}
