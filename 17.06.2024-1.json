@@ -1,0 +1,25 @@
+{
+    "name": "Jeremy Vargas",
+    "age": 77,
+    "address": {
+        "street": "Trujillo Villages",
+        "city": "South Daniel",
+        "state": "Indiana",
+        "zip": "74342"
+    },
+    "contact": {
+        "phone": "(266)454-4121",
+        "servicePhone": "800255121"
+    },
+    "birthday": "1948-10-07",
+    "ip": "32.193.214.232",
+    "foo": "bar",
+    "profile": {
+        "about": "Effort yard military seat mention whatever. Particular on authority than strong. Brother two soon site choice what.",
+        "bio": "Plant television surface single. Radio yet strong base audience single.\nDifficult about more brother. Civil because maintain challenge."
+    },
+    "currency": [
+        "UGX",
+        "Ugandan shilling"
+    ]
+}
