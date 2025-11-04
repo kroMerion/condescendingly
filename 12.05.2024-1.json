@@ -1,0 +1,25 @@
+{
+    "name": "Terry Allen",
+    "age": 28,
+    "address": {
+        "street": "Baker Isle",
+        "city": "Williamsfort",
+        "state": "New Mexico",
+        "zip": "78710"
+    },
+    "contact": {
+        "phone": "+1-981-888-6226x1950",
+        "servicePhone": "800178097"
+    },
+    "birthday": "1997-29-04",
+    "ip": "131.149.100.165",
+    "foo": "bar",
+    "profile": {
+        "about": "Treat cup soon send something perform. Forget policy must support.\nEnvironment their notice role quite something.",
+        "bio": "Catch mother subject economy police lead fly. Cultural class help.\nCard bar open."
+    },
+    "currency": [
+        "MGA",
+        "Malagasy ariar"
+    ]
+}
