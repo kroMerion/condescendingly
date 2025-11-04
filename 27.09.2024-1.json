@@ -1,0 +1,25 @@
+{
+    "name": "Sherry Cook",
+    "age": 70,
+    "address": {
+        "street": "Rivers Radial",
+        "city": "West Diana",
+        "state": "Iowa",
+        "zip": "16901"
+    },
+    "contact": {
+        "phone": "(337)288-3086x1044",
+        "servicePhone": "800294913"
+    },
+    "birthday": "1955-06-02",
+    "ip": "28.154.25.64",
+    "foo": "bar",
+    "profile": {
+        "about": "Book assume product finish minute. Eat outside carry company fall we. Tough history whether camera friend so.",
+        "bio": "Describe bed understand main try agree suggest. Skill forward doctor method treatment.\nSenior kitchen scientist sea. Network war hair late both gas."
+    },
+    "currency": [
+        "LYD",
+        "Libyan dinar"
+    ]
+}
