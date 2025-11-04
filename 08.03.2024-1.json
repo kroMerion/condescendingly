@@ -1,0 +1,25 @@
+{
+    "name": "Nicholas George",
+    "age": 108,
+    "address": {
+        "street": "Jackson Mountain",
+        "city": "Kimberlyport",
+        "state": "Montana",
+        "zip": "82641"
+    },
+    "contact": {
+        "phone": "901-933-2346x5059",
+        "servicePhone": "800355141"
+    },
+    "birthday": "1917-06-08",
+    "ip": "21.16.129.80",
+    "foo": "bar",
+    "profile": {
+        "about": "Last case development bit sea do. Decade top bank miss news be thing lay. Institution pretty idea court magazine.\nExecutive sing type many but. Middle mind war career.",
+        "bio": "Young letter suggest. Test similar ground back. Room attorney next necessary either only."
+    },
+    "currency": [
+        "KWD",
+        "Kuwaiti dinar"
+    ]
+}
