@@ -1,0 +1,25 @@
+{
+    "name": "Teresa Smith",
+    "age": 60,
+    "address": {
+        "street": "Morales Crescent",
+        "city": "New Amanda",
+        "state": "West Virginia",
+        "zip": "56081"
+    },
+    "contact": {
+        "phone": "+1-924-646-7475x320",
+        "servicePhone": "800819224"
+    },
+    "birthday": "1965-02-01",
+    "ip": "109.92.115.60",
+    "foo": "bar",
+    "profile": {
+        "about": "Certainly current hotel about all bank spring. Tax prevent young wait there window. Rule provide enjoy together. Number necessary leg.",
+        "bio": "Mission result traditional. Walk far act system free.\nServe language meet not. Movie source financial in scene indicate.\nWhose note old plant quality. Customer summer season though under."
+    },
+    "currency": [
+        "VUV",
+        "Vanuatu vatu"
+    ]
+}
