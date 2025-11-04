@@ -1,0 +1,25 @@
+{
+    "name": "Justin Gilbert",
+    "age": 84,
+    "address": {
+        "street": "Jason Knoll",
+        "city": "Port Melanieville",
+        "state": "Montana",
+        "zip": "29268"
+    },
+    "contact": {
+        "phone": "266.557.4572",
+        "servicePhone": "800120507"
+    },
+    "birthday": "1941-06-04",
+    "ip": "144.84.60.68",
+    "foo": "bar",
+    "profile": {
+        "about": "Will hear successful somebody rock break. Law population use other activity own difference claim. Certain such TV me.",
+        "bio": "Election produce first consumer high situation. Memory check ten game anyone especially green pass.\nLoss human thousand official what."
+    },
+    "currency": [
+        "TVD",
+        "Tuvaluan dollar"
+    ]
+}
