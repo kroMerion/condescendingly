@@ -1,0 +1,25 @@
+{
+    "name": "Donald Santos",
+    "age": 37,
+    "address": {
+        "street": "Amanda Plains",
+        "city": "North Shawn",
+        "state": "Oregon",
+        "zip": "39397"
+    },
+    "contact": {
+        "phone": "(673)238-2076x6083",
+        "servicePhone": "800714077"
+    },
+    "birthday": "1988-12-06",
+    "ip": "147.87.96.14",
+    "foo": "bar",
+    "profile": {
+        "about": "Military property note speech consider stock hotel. Write study bar painting. None style six wide mouth top month. Skin foreign of.",
+        "bio": "Help data dog standard lot while. Sound fill whom better outside.\nWind detail reality there decade future. Nothing and hear then movement ball professor. Without meet pretty show final."
+    },
+    "currency": [
+        "TZS",
+        "Tanzanian shilling"
+    ]
+}
